@@ -1,5 +1,7 @@
 # 🏫 Phần Mềm Xếp Thời Khóa Biểu Trường Tiểu Học (30 GV - 15 Lớp)
 
+> **Bản hiện tại: một người phụ trách xếp lịch.** Dữ liệu lưu trong trình duyệt của máy đang dùng; xem `HUONG-DAN-SU-DUNG.md` để thao tác và lưu ý sao lưu Excel/PDF.
+
 Ứng dụng web miễn phí dành riêng cho trường tiểu học, hỗ trợ nhóm giáo viên cùng xếp lịch, tự động phát hiện xung đột và xuất file Excel / PDF.
 
 ---
